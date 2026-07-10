@@ -1,0 +1,75 @@
+/* ===========================
+        CERTIFICATES SECTION
+=========================== */
+
+.certificates{
+    width:100%;
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.certificate-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.certificate-card{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    border-top:5px solid #2563eb;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.certificate-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.15);
+}
+
+.certificate-card h3{
+
+    color:#111827;
+
+    font-size:22px;
+
+    margin-bottom:18px;
+}
+
+.certificate-card p{
+
+    color:#4b5563;
+
+    line-height:1.8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.certificate-container{
+
+grid-template-columns:1fr;
+
+}
+
+.certificate-card{
+
+padding:25px;
+
+}
+
+}

@@ -1,0 +1,95 @@
+/* ===========================
+   EDUCATION SECTION
+=========================== */
+
+.education{
+    width:100%;
+    padding:100px 0;
+    background:#f8fbff;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h4{
+    color:#1565c0;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.section-title h2{
+    font-size:40px;
+    color:#222;
+}
+
+.education-container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+}
+
+.education-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.education-card:hover{
+
+    transform:translateY(-8px);
+}
+
+.education-card span{
+
+    display:inline-block;
+
+    background:#1565c0;
+
+    color:white;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+}
+
+.education-card h3{
+
+    color:#1565c0;
+
+    margin-bottom:10px;
+}
+
+.education-card h4{
+
+    color:#444;
+
+    margin-bottom:15px;
+}
+
+.education-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}

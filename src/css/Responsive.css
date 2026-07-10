@@ -1,0 +1,35 @@
+/* ===========================
+   GLOBAL RESPONSIVE
+=========================== */
+
+@media (max-width: 768px){
+
+.section-title h2{
+
+font-size:30px;
+}
+
+.hero-content h1{
+
+font-size:42px;
+}
+
+.hero-content h2{
+
+font-size:22px;
+}
+
+.about-left h2{
+
+font-size:30px;
+}
+
+.footer-links,
+.footer-social{
+
+flex-direction:column;
+
+gap:15px;
+}
+
+}
